@@ -1,0 +1,5 @@
+deepfake_env/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.vscode/
